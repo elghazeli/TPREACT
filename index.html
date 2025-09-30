@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<head>
+<title> HELLO WORLD</title>
+<style>
+    body {
+        color: #a31010;
+        text-align:center;
+        padding:40px 20px;
+    }
+    h1{
+        color:#1021a3;
+    }
+    p{
+        width:60%;
+        text-align: center;
+        color:#e75d5d;
+        font-size: 1.3rem;
+        line-height: 1.8;
+        padding:30px;
+    }
+   button{
+    border-radius: 65px;
+    padding:18px 35px;
+    background-color:#89b5f7 ;
+    /*Supprimer le contour*/
+    border:none;
+    outline:none;
+    color:white;
+   }
+   button:hover  {
+    background-color: #c2efb3;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    cursor:pointer;
+    transform: translateY(-5px);
+   }
+  
+   
+    
+</style>
+</head>
+<script>
+    function changerText() {
+        document.getElementById("t1").innerHTML="Hello World" ;
+        }
+    function changerColor() {
+        document.getElementById("t1").style.color="blue" ;
+        }
+    function afficheralert () {
+        window.alert("hello!");
+        }
+</script>
+<body> 
+    <h1>Hi everyone</h1>
+    <p id="t1">Welcome Back , I wish for you a happy year</p>
+    <button onclick="changerText()">cliquez ici</button>
+    <button onclick="changerColor()">Changer le coleur</button>
+    <button onclick="afficheralert()">afficher alert</button>
+</body>
